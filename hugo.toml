@@ -29,7 +29,7 @@ enableRobotsTXT = true
 
 [params.label]
   text = "Miho Tanaka"
-  icon = "/uploads/portrait.jpg"
+  icon = "/uploads/portrait_new.png.png"
   iconHeight = 34
 
 [params.banner]
